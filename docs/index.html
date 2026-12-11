@@ -38,6 +38,10 @@
   main { max-width: 1200px; margin: 0 auto; padding: 32px 16px 64px; }
   h1 { font-size: 26px; margin: 0 0 8px; }
   h2 { font-size: 17px; margin: 32px 0 4px; }
+  .closed {
+    margin: 12px 0; padding: 8px 12px; background: var(--raised);
+    border-left: 4px solid var(--tab); border-radius: 4px;
+  }
   p { margin: 0 0 12px; }
   a { color: var(--accent); }
   code { font: 13px ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
@@ -95,6 +99,10 @@
 <body>
 <main>
   <h1>The inertia challenge</h1>
+  <p class="closed">
+    <b>The challenge is closed since December 11, 2026.</b> No new submission
+    is taken: the scores below are the final ones.
+  </p>
   <p>
     A scoreboard for k-means. A submission is the label of each sample of a
     dataset, and its score is the inertia of these labels: the sum of the

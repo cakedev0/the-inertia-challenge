@@ -6,6 +6,10 @@ A scoreboard for k-means: run your algorithm on your side, submit the labels,
 and compare your inertia to the others on
 [the dashboard](https://cakedev0.github.io/the-inertia-challenge/).
 
+**The challenge is closed since December 11, 2026.** The server takes no new
+submission. The dashboard keeps the scores as they were, and `inertia-score`
+still computes the score of your labels on your side.
+
 ## Quick start
 
 ```bash
